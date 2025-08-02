@@ -1,0 +1,26 @@
+nav{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+ul{
+    display: flex;
+    list-style: none;
+    font-size: 18px;
+
+}
+ul li a{
+    text-decoration: none;
+    margin-right: 20px;
+    color:black;
+}
+.justone{
+    justify-content: space-around;
+}
+.textone{
+    margin-top: 100px;
+}
+.linkthree{
+    text-decoration: none;
+   margin-left: 120px;
+}

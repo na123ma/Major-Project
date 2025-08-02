@@ -1,0 +1,40 @@
+body{
+    background: linear-gradient(rgba(178, 28, 28, 0.347),rgba(19, 147, 179, 0.584));
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+.formone{
+    position: absolute;
+    left: 50%;
+    top:50%;
+    transform: translate(-50%,-50%);
+}
+.inputtwo{
+    outline: none;
+    border-radius: 20px;
+    padding: 10px;
+    font-weight: 500;
+    border: 1px solid white;
+    font-weight: 600;
+}
+label{
+    display: inline-block;
+    width: 250px;
+}
+.btntwo{
+
+    padding: 10px;
+    outline: none;
+    font-weight: 600;
+
+}
+.linktwo{
+        font-weight: 600;
+    text-decoration: none;
+    background-color: white;
+    padding: 10px;
+    margin-left: 30px;
+    outline: none;
+    color: black;
+    border: 1px solidwhite;
+}

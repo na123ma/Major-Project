@@ -1,0 +1,18 @@
+body{
+    background:linear-gradient(rgba(0.1,0.1,0.1,0.1),rgba(0.1,0.1,0.1,0.1));
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+ul{
+    display: flex;
+    list-style: none;
+    font-size: 18px;
+}
+ul li a{
+    text-decoration: none;
+    margin-right: 20px;
+    color:black;
+}
